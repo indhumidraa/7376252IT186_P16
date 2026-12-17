@@ -1,0 +1,11 @@
+
+Which keyword defines a function in Python?|func|def|function|lambda|B|Python
+Which data type stores True or False?|int|str|bool|float|C|Python
+What is the output of 10 // 3?|3.33|3|1|0|B|Python
+Which symbol is used for comments in Python?|//|/*|#|--|C|Python
+Which data structure stores key-value pairs?|List|Tuple|Set|Dictionary|D|Python
+Which keyword is used for a conditional statement?|for|if|def|try|B|Python
+What is the output of 2 ** 3?|5|6|8|9|C|Python
+Which function finds the length of a list?|count()|size()|len()|length()|C|Python
+Which loop iterates over a sequence?|if|for|try|break|B|Python
+Which block handles an exception?|try|except|finally|else|B|Python

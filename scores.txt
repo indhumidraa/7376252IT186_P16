@@ -1,0 +1,12 @@
+
+Alex|Python|8|1|1|31
+Derek|Python|7|2|1|26
+Cam|Python|6|3|1|21
+Angela|Python|9|1|0|35
+Varun|Python|5|3|2|17
+Isabel|Python|8|2|0|30
+Nisha|Python|7|1|2|27
+Arun|Python|6|2|2|22
+Priya|Python|9|0|1|36
+Kavin|Python|5|4|1|16
+Akshay|Python|1|0|1|4
