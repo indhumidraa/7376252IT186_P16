@@ -199,7 +199,7 @@ class Quiz:
             n = int(input("Enter question number to delete: "))
 
             if n>=1 and n<=(len(self.ques)):
-                self.ques.pop(n--1)
+                self.ques.pop(n-1)
                 self.save_ques()
                 print("Deleted successfully!")
 
@@ -210,6 +210,12 @@ class Quiz:
             print("Invalid question number.")
 
     def admin_menu(self):
+        password = input("Enter admin password: ").strip()
+
+        if password !=self.password:
+            print("Incorrect admin password.")
+            return
+
         while True:
             print("\nAdmin Menu")
             print(f"1. Add question\n2. View questions\n3. Edit question\n4. Delete question\n5. Back to main menu")
@@ -243,4 +249,167 @@ class Quiz:
             print("No questions found.")
             return
 
-        
+        name = input("Enter your name: ").strip()
+        while name == "" or "|" in name:
+            print("Invalid name.")
+            name = input("Enter your name: ").strip()
+
+        categories = self.get_categories()
+        print("Available categories:")
+        for i in range(len(categories)):
+            print(f"{i+1}. {categories[i]}")
+
+        try:
+            n = int(input("Enter category number: "))
+            if n<1 or n>len(categories):
+                print("Invalid category number.")
+                return
+
+        except ValueError:
+            print("Invalid category number.")
+            return
+
+        category = categories[n-1]   
+        selected = []
+
+        for q in self.ques:
+            if q["category"].lower() == category.lower():
+                selected.append(q)
+
+        try:
+            total = int(input("Enter number of questions: "))
+            if total<1 or total>len(selected):
+                print("Invalid number of questions.")
+                return
+
+        except ValueError:
+            print("Invalid number of questions.")
+            return
+
+        correct = 0
+        wrong = 0
+        skipped = 0
+
+        for i in range(total):
+            q = selected[i]
+            print(f"\n------------\n{i+1}. {q["ques"]}\nA. {q["A"]}\nB. {q["B"]}\nC. {q["C"]}\nD. {q["D"]}")
+
+            ans = input("Enter answer (A/B/C/D) or 0 to skip: ").strip().upper()
+            while ans not in ["A", "B", "C", "D", "0"]:
+                print("Invalid answer.")
+                ans = input("Enter answer (A/B/C/D) or 0 to skip: ").strip().upper()
+
+            if ans == "0":
+                skipped +=1
+                print("Skipped.")
+
+            elif ans == q["ans"]:
+                correct +=1
+                print("Correct!")
+
+            else:
+                wrong +=1
+                print(f"Wrong! Correct answer is {q['ans']}.")
+
+            print(f"Correct answer: {q['answer']} - q[q['ans']]")
+
+        score = correct*4 - wrong
+        max = total*4
+
+        print(f"\nQuiz Result\nName: {name}\nCategory: {category}\nCorrect: {correct}\nWrong: {wrong}\nSkipped: {skipped}\nScore: {score}/{max}")
+
+        with open("scores.txt","a") as f:
+            line = f"{name}|{category}|{str(correct)}|{str(wrong)}|{str(skipped)}|{str(score)}\n"
+            f.write(line)
+        f.close()
+
+        s = {
+            "name": name,
+            "category": category,
+            "correct": correct,
+            "wrong": wrong,
+            "skipped": skipped,
+            "score": score
+        }
+
+        self.scores.append(s)
+        print("Saved successfully!")
+
+    def leaderboard(self):
+        if len(self.scores) == 0:
+            print("No scores found.")
+            return
+
+        scores = []
+
+        for s in self.scores:
+            scores.append(s)
+
+        for i in range(len(scores)):
+            for j in range(len(scores)-i-1):
+                if scores[j]["score"] < scores[j+1]["score"]:
+                    scores[j], scores[j+1] = scores[j+1], scores[j]
+
+                elif scores[j]["score"] == scores[j+1]["score"]:
+                    if scores[j]["wrong"] > scores[j+1]["wrong"]:
+                        scores[j], scores[j+1] = scores[j+1], scores[j]
+
+        print("Leaderboard - TOP 10")
+        print(f"{'Rank':<5}{'Name':<20}{'Category':<15}{'Score':>10}")
+        limit = len(score)
+
+        if limit>10:
+            limit = 10
+
+        for i in range(limit):
+            s = scores[i]
+
+            print(f"{i+1:<5}{s['name']:<20}{s['category']:<15}{s['score']:>10}")
+
+
+    def player_his(self):
+        name = input("Enter your name: ").strip()
+        while name == "" or "|" in name:
+            print("Invalid name.")
+            name = input("Enter your name: ").strip()
+
+        c=0
+        best = None
+        print("Your History")
+
+        for s in self.scores:
+            if s["name"].lower() == name.lower():
+                c+=1
+                print(f"{c}. Category: {s['category']}, Correct: {s['correct']}, Wrong: {s['wrong']}, Skipped: {s['skipped']}, Score: {s['score']}")
+
+                if best is None or s["score"] > best:
+                    best = s["score"]
+
+        if c ==0:
+            print("No history found.")
+        else:
+            print(f"\nTotal Attempts: {c}\nBest Score: {best}")
+
+    def main_menu(self):
+        while True:
+            print("\n---Menu---")
+            print("1. Play Quiz\n2. Leaderboard\n3. Player History\n4. Admin Menu\n5. Exit")
+
+            c = input("Enter choice: ").strip()
+
+            if c == "1":
+                self.play_quiz()
+            elif c == "2":
+                self.leaderboard()
+            elif c == "3":
+                self.player_his()
+            elif c == "4":
+                self.admin_menu()
+            elif c == "5":
+                print("Thank you for playing!")
+                break
+            else:
+                print("Invalid choice.")
+
+game = Quiz()
+game.main_menu()
