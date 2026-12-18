@@ -1,0 +1,333 @@
+---Menu---
+1. Play Quiz
+2. Leaderboard
+3. Player History
+4. Admin Menu
+5. Exit
+Enter choice: 1
+Enter your name: Isabel
+Available categories:
+1. Python
+Enter category number: 1
+Enter number of questions: 10
+
+------------
+1. Which keyword defines a function in Python?
+A. func
+B. def
+C. function
+D. lambda
+Enter answer (A/B/C/D) or 0 to skip: b
+Correct!
+Correct answer: B - def
+
+------------
+2. Which data type stores True or False?
+A. int
+B. str
+C. bool
+D. float
+Enter answer (A/B/C/D) or 0 to skip: 0
+Skipped.
+Correct answer: C - bool
+
+------------
+3. What is the output of 10 // 3?
+A. 3.33
+B. 3
+C. 1
+D. 0
+Enter answer (A/B/C/D) or 0 to skip: B
+Correct!
+Correct answer: B - 3
+
+------------
+4. Which symbol is used for comments in Python?
+A. //
+B. /*
+C. #
+D. --
+Enter answer (A/B/C/D) or 0 to skip: 4
+Invalid answer.
+Enter answer (A/B/C/D) or 0 to skip: C
+Correct!
+Correct answer: C - #
+
+------------
+5. Which data structure stores key-value pairs?
+A. List
+B. Tuple
+C. Set
+D. Dictionary
+Enter answer (A/B/C/D) or 0 to skip: D
+Correct!
+Correct answer: D - Dictionary
+
+------------
+6. Which keyword is used for a conditional statement?
+A. for
+B. if
+C. def
+D. try
+Enter answer (A/B/C/D) or 0 to skip: b
+Correct!
+Correct answer: B - if
+
+------------
+7. What is the output of 2 ** 3?
+A. 5
+B. 6
+C. 8
+D. 9
+Enter answer (A/B/C/D) or 0 to skip: 8
+Invalid answer.
+Enter answer (A/B/C/D) or 0 to skip: c
+Correct!
+Correct answer: C - 8
+
+------------
+8. Which function finds the length of a list?
+A. count()
+B. size()
+C. len()
+D. length()
+Enter answer (A/B/C/D) or 0 to skip: c
+Correct!
+Correct answer: C - len()
+
+------------
+9. Which loop iterates over a sequence?
+A. if
+B. for
+C. try
+D. break
+Enter answer (A/B/C/D) or 0 to skip: b
+Correct!
+Correct answer: B - for
+
+------------
+10. Which block handles an exception?
+A. try
+B. except
+C. finally
+D. else
+Enter answer (A/B/C/D) or 0 to skip: c
+Wrong! Correct answer is B.
+Correct answer: B - except
+
+Quiz Result
+Name: Isabel
+Category: Python
+Correct: 8
+Wrong: 1
+Skipped: 1
+Score: 31/40
+Saved successfully!
+
+---Menu---
+1. Play Quiz
+2. Leaderboard
+3. Player History
+4. Admin Menu
+5. Exit
+Enter choice: 2
+Leaderboard - TOP 10
+Rank Name                Category            Score
+1    Priya               Python                 36
+2    Angela              Python                 35
+3    Alex                Python                 31
+4    Isabel              Python                 31
+5    Isabel              Python                 30
+6    Nisha               Python                 27
+7    Derek               Python                 26
+8    Arun                Python                 22
+9    Cam                 Python                 21
+10   Varun               Python                 17
+
+---Menu---
+1. Play Quiz
+2. Leaderboard
+3. Player History
+4. Admin Menu
+5. Exit
+Enter choice: 3
+Enter your name: Isabel
+Your History
+1. Category: Python, Correct: 8, Wrong: 2, Skipped: 0, Score: 30
+2. Category: Python, Correct: 8, Wrong: 1, Skipped: 1, Score: 31
+
+Total Attempts: 2
+Best Score: 31
+
+---Menu---
+1. Play Quiz
+2. Leaderboard
+3. Player History
+4. Admin Menu
+5. Exit
+Enter choice: 4
+Enter admin password: helloworld
+
+Admin Menu
+1. Add question
+2. View questions
+3. Edit question
+4. Delete question
+5. Back to main menu
+Enter choice: 2
+Question list
+1. Which keyword defines a function in Python? (A: func, B: def, C: function, D: lambda, Answer: B, Category: Python)
+2. Which data type stores True or False? (A: int, B: str, C: bool, D: float, Answer: C, Category: Python)
+3. What is the output of 10 // 3? (A: 3.33, B: 3, C: 1, D: 0, Answer: B, Category: Python)
+4. Which symbol is used for comments in Python? (A: //, B: /*, C: #, D: --, Answer: C, Category: Python)
+5. Which data structure stores key-value pairs? (A: List, B: Tuple, C: Set, D: Dictionary, Answer: D, Category: Python)
+6. Which keyword is used for a conditional statement? (A: for, B: if, C: def, D: try, Answer: B, Category: Python)
+7. What is the output of 2 ** 3? (A: 5, B: 6, C: 8, D: 9, Answer: C, Category: Python)
+8. Which function finds the length of a list? (A: count(), B: size(), C: len(), D: length(), Answer: C, Category: Python)
+9. Which loop iterates over a sequence? (A: if, B: for, C: try, D: break, Answer: B, Category: Python)
+10. Which block handles an exception? (A: try, B: except, C: finally, D: else, Answer: B, Category: Python)
+
+Admin Menu
+1. Add question
+2. View questions
+3. Edit question
+4. Delete question
+5. Back to main menu
+Enter choice: 1
+Add question
+Enter question: Which data structure follows the FIFO principle?
+Enter option A: Stack
+Enter option B: Queue
+Enter option C: Tree
+Enter option D: Graph
+Enter correct answer (A/B/C/D): B
+Enter category: Data Structures
+Added successfully!
+
+Admin Menu
+1. Add question
+2. View questions
+3. Edit question
+4. Delete question
+5. Back to main menu
+Enter choice: 2
+Question list
+1. Which keyword defines a function in Python? (A: func, B: def, C: function, D: lambda, Answer: B, Category: Python)
+2. Which data type stores True or False? (A: int, B: str, C: bool, D: float, Answer: C, Category: Python)
+3. What is the output of 10 // 3? (A: 3.33, B: 3, C: 1, D: 0, Answer: B, Category: Python)
+4. Which symbol is used for comments in Python? (A: //, B: /*, C: #, D: --, Answer: C, Category: Python)
+5. Which data structure stores key-value pairs? (A: List, B: Tuple, C: Set, D: Dictionary, Answer: D, Category: Python)
+6. Which keyword is used for a conditional statement? (A: for, B: if, C: def, D: try, Answer: B, Category: Python)
+7. What is the output of 2 ** 3? (A: 5, B: 6, C: 8, D: 9, Answer: C, Category: Python)
+8. Which function finds the length of a list? (A: count(), B: size(), C: len(), D: length(), Answer: C, Category: Python)
+9. Which loop iterates over a sequence? (A: if, B: for, C: try, D: break, Answer: B, Category: Python)
+10. Which block handles an exception? (A: try, B: except, C: finally, D: else, Answer: B, Category: Python)
+11. Which data structure follows the FIFO principle? (A: Stack, B: Queue, C: Tree, D: Graph, Answer: B, Category: Data Structures)
+
+Admin Menu
+1. Add question
+2. View questions
+3. Edit question
+4. Delete question
+5. Back to main menu
+Enter choice: 3
+Question list
+1. Which keyword defines a function in Python? (A: func, B: def, C: function, D: lambda, Answer: B, Category: Python)
+2. Which data type stores True or False? (A: int, B: str, C: bool, D: float, Answer: C, Category: Python)
+3. What is the output of 10 // 3? (A: 3.33, B: 3, C: 1, D: 0, Answer: B, Category: Python)
+4. Which symbol is used for comments in Python? (A: //, B: /*, C: #, D: --, Answer: C, Category: Python)
+5. Which data structure stores key-value pairs? (A: List, B: Tuple, C: Set, D: Dictionary, Answer: D, Category: Python)
+6. Which keyword is used for a conditional statement? (A: for, B: if, C: def, D: try, Answer: B, Category: Python)
+7. What is the output of 2 ** 3? (A: 5, B: 6, C: 8, D: 9, Answer: C, Category: Python)
+8. Which function finds the length of a list? (A: count(), B: size(), C: len(), D: length(), Answer: C, Category: Python)
+9. Which loop iterates over a sequence? (A: if, B: for, C: try, D: break, Answer: B, Category: Python)
+10. Which block handles an exception? (A: try, B: except, C: finally, D: else, Answer: B, Category: Python)
+11. Which data structure follows the FIFO principle? (A: Stack, B: Queue, C: Tree, D: Graph, Answer: B, Category: Data Structures)
+Enter question number to edit: 11
+Press enter to keep current value.
+Enter question: 
+Enter option A: 
+Enter option B: 
+Enter option C: 
+Enter option D: 
+Enter correct answer (A/B/C/D): 
+Enter category: Data Structure
+Question edited successfully!
+
+Admin Menu
+1. Add question
+2. View questions
+3. Edit question
+4. Delete question
+5. Back to main menu
+Enter choice: 2
+Question list
+1. Which keyword defines a function in Python? (A: func, B: def, C: function, D: lambda, Answer: B, Category: Python)
+2. Which data type stores True or False? (A: int, B: str, C: bool, D: float, Answer: C, Category: Python)
+3. What is the output of 10 // 3? (A: 3.33, B: 3, C: 1, D: 0, Answer: B, Category: Python)
+4. Which symbol is used for comments in Python? (A: //, B: /*, C: #, D: --, Answer: C, Category: Python)
+5. Which data structure stores key-value pairs? (A: List, B: Tuple, C: Set, D: Dictionary, Answer: D, Category: Python)
+6. Which keyword is used for a conditional statement? (A: for, B: if, C: def, D: try, Answer: B, Category: Python)
+7. What is the output of 2 ** 3? (A: 5, B: 6, C: 8, D: 9, Answer: C, Category: Python)
+8. Which function finds the length of a list? (A: count(), B: size(), C: len(), D: length(), Answer: C, Category: Python)
+9. Which loop iterates over a sequence? (A: if, B: for, C: try, D: break, Answer: B, Category: Python)
+10. Which block handles an exception? (A: try, B: except, C: finally, D: else, Answer: B, Category: Python)
+11. Which data structure follows the FIFO principle? (A: Stack, B: Queue, C: Tree, D: Graph, Answer: B, Category: Data Structure)
+
+Admin Menu
+1. Add question
+2. View questions
+3. Edit question
+4. Delete question
+5. Back to main menu
+Enter choice: 4
+Question list
+1. Which keyword defines a function in Python? (A: func, B: def, C: function, D: lambda, Answer: B, Category: Python)
+2. Which data type stores True or False? (A: int, B: str, C: bool, D: float, Answer: C, Category: Python)
+3. What is the output of 10 // 3? (A: 3.33, B: 3, C: 1, D: 0, Answer: B, Category: Python)
+4. Which symbol is used for comments in Python? (A: //, B: /*, C: #, D: --, Answer: C, Category: Python)
+5. Which data structure stores key-value pairs? (A: List, B: Tuple, C: Set, D: Dictionary, Answer: D, Category: Python)
+6. Which keyword is used for a conditional statement? (A: for, B: if, C: def, D: try, Answer: B, Category: Python)
+7. What is the output of 2 ** 3? (A: 5, B: 6, C: 8, D: 9, Answer: C, Category: Python)
+8. Which function finds the length of a list? (A: count(), B: size(), C: len(), D: length(), Answer: C, Category: Python)
+9. Which loop iterates over a sequence? (A: if, B: for, C: try, D: break, Answer: B, Category: Python)
+10. Which block handles an exception? (A: try, B: except, C: finally, D: else, Answer: B, Category: Python)
+11. Which data structure follows the FIFO principle? (A: Stack, B: Queue, C: Tree, D: Graph, Answer: B, Category: Data Structure)
+Enter question number to delete: 11
+Deleted successfully!
+
+Admin Menu
+1. Add question
+2. View questions
+3. Edit question
+4. Delete question
+5. Back to main menu
+Enter choice: 2
+Question list
+1. Which keyword defines a function in Python? (A: func, B: def, C: function, D: lambda, Answer: B, Category: Python)
+2. Which data type stores True or False? (A: int, B: str, C: bool, D: float, Answer: C, Category: Python)
+3. What is the output of 10 // 3? (A: 3.33, B: 3, C: 1, D: 0, Answer: B, Category: Python)
+4. Which symbol is used for comments in Python? (A: //, B: /*, C: #, D: --, Answer: C, Category: Python)
+5. Which data structure stores key-value pairs? (A: List, B: Tuple, C: Set, D: Dictionary, Answer: D, Category: Python)
+6. Which keyword is used for a conditional statement? (A: for, B: if, C: def, D: try, Answer: B, Category: Python)
+7. What is the output of 2 ** 3? (A: 5, B: 6, C: 8, D: 9, Answer: C, Category: Python)
+8. Which function finds the length of a list? (A: count(), B: size(), C: len(), D: length(), Answer: C, Category: Python)
+9. Which loop iterates over a sequence? (A: if, B: for, C: try, D: break, Answer: B, Category: Python)
+10. Which block handles an exception? (A: try, B: except, C: finally, D: else, Answer: B, Category: Python)
+
+Admin Menu
+1. Add question
+2. View questions
+3. Edit question
+4. Delete question
+5. Back to main menu
+Enter choice: 5
+
+---Menu---
+1. Play Quiz
+2. Leaderboard
+3. Player History
+4. Admin Menu
+5. Exit
+Enter choice: 5
+Thank you for playing!

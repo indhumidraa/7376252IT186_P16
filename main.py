@@ -292,7 +292,7 @@ class Quiz:
 
         for i in range(total):
             q = selected[i]
-            print(f"\n------------\n{i+1}. {q["ques"]}\nA. {q["A"]}\nB. {q["B"]}\nC. {q["C"]}\nD. {q["D"]}")
+            print(f"\n------------\n{i+1}. {q['ques']}\nA. {q['A']}\nB. {q['B']}\nC. {q['C']}\nD. {q['D']}")
 
             ans = input("Enter answer (A/B/C/D) or 0 to skip: ").strip().upper()
             while ans not in ["A", "B", "C", "D", "0"]:
@@ -311,7 +311,7 @@ class Quiz:
                 wrong +=1
                 print(f"Wrong! Correct answer is {q['ans']}.")
 
-            print(f"Correct answer: {q['answer']} - q[q['ans']]")
+            print(f"Correct answer: {q['ans']} - {q[q['ans']]}")
 
         score = correct*4 - wrong
         max = total*4
@@ -356,7 +356,7 @@ class Quiz:
 
         print("Leaderboard - TOP 10")
         print(f"{'Rank':<5}{'Name':<20}{'Category':<15}{'Score':>10}")
-        limit = len(score)
+        limit = len(scores)
 
         if limit>10:
             limit = 10
